@@ -1,0 +1,24 @@
+{
+  "name": "food-delivery-api",
+  "version": "1.0.0",
+  "description": "Food Delivery API using Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anjalikumari23cs/Practical-Exam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anjalikumari23cs/Practical-Exam/issues"
+  },
+  "homepage": "https://github.com/anjalikumari23cs/Practical-Exam#readme"
+}
